@@ -7,5 +7,68 @@
     "lang": "fr",
     "version": 7,
     "nsfw": 0
+  },
+  {
+    "id": "fr.lelscans",
+    "name": "Lel Scans",
+    "file": "fr.lelscans-v1.aix",
+    "icon": "fr.lelscans-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.bentomanga",
+    "name": "Bento Manga",
+    "file": "fr.bentomanga-v1.aix",
+    "icon": "fr.bentomanga-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.lelmanga",
+    "name": "Lel Manga",
+    "file": "fr.lelmanga-v1.aix",
+    "icon": "fr.lelmanga-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.mangascantrad",
+    "name": "Manga Scantrad",
+    "file": "fr.mangascantrad-v1.aix",
+    "icon": "fr.mangascantrad-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.scan1",
+    "name": "Scan-1",
+    "file": "fr.scan1-v1.aix",
+    "icon": "fr.scan1-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.animesama",
+    "name": "Anime-Sama",
+    "file": "fr.animesama-v1.aix",
+    "icon": "fr.animesama-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
+  },
+  {
+    "id": "fr.manganews",
+    "name": "Manga News",
+    "file": "fr.manganews-v1.aix",
+    "icon": "fr.manganews-v1.png",
+    "lang": "fr",
+    "version": 1,
+    "nsfw": 0
   }
 ]
