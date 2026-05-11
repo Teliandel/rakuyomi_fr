@@ -1,0 +1,11 @@
+[
+  {
+    "id": "fr.sushiscan",
+    "name": "Sushi-Scan",
+    "file": "fr.sushiscan-v7.aix",
+    "icon": "fr.sushiscan-v7.png",
+    "lang": "fr",
+    "version": 7,
+    "nsfw": 0
+  }
+]
